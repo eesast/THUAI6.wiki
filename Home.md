@@ -1,1 +1,1 @@
-Welcome to the THUAI6 wiki!
+# THUAI6
