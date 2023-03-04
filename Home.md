@@ -101,5 +101,5 @@ GitLink 镜像地址：[THUAI6: GitLink Mirror](https://www.gitlink.org.cn/EESAS
 
 [清华大学电子工程系学生科协（EESAST）](https://eesast.com)软件部
 
-![EESAST](https://raw.githubusercontent.com/eesast/THUAI5/dev/resource/eesast_logo_32x32.png)
+![EESAST](https://raw.githubusercontent.com/eesast/THUAI6/dev/resource/eesast_logo_32x32.png)
 
