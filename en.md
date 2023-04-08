@@ -24,10 +24,13 @@ The user interface is written in C++ or Python, using the C++17 standard for the
 ## Game Interface
 The game interface is written in Unity. The style is simple but beautiful, minimalist and up-to-date:
 
+</br>
+<div align="center"><img src="https://github.com/eesast/THUAI6/blob/dev/resource/interface.jpg" width="50%" /></div>
+<div align="center">Graduate, Girl!</div>
+</br>
 
-Graduate, Girl
 ## Game Design
-THUAI6 game design please look forward to.
+THUAI6 game design is on the way.
 
 ## Game Features
 The teammate communication system is a consistent feature of the team-based programming competition. In the game, each player can send messages to the team members of the same team, which is used for communication and collaboration among teammates.
