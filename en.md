@@ -25,7 +25,7 @@ The user interface is written in C++ or Python, using the C++17 standard for the
 The game interface is written in Unity. The style is simple but beautiful, minimalist and up-to-date:
 
 </br>
-<div align="center"><img src="https://github.com/eesast/THUAI6/blob/dev/resource/interface.jpg" width="50%" /></div>
+<div align="center"><img src="https://raw.githubusercontent.com/eesast/THUAI6/dev/resource/interface.jpg" width="50%" /></div>
 <div align="center">Graduate, Girl!</div>
 </br>
 
