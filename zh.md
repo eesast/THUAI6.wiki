@@ -56,15 +56,15 @@ THUAI6 由 Server、选手 C++ 与 Python 接口、图形界面客户端、Unity
 THUAI6 联机采用 C/S 模型，Server 即服务器端，基于 .NET 6 框架。Server 是游戏的真正运行位置。  
 Server 还支持游戏回放文件的生成和读取，以支持游戏结束后重新观看比赛。  
 
-## 选手接口
+### 选手接口
 
 THUAI6 支持 C++ 和 Python 语言进行选手代码的编写，未来计划加入更多语言的支持。
 
-### 选手 C++ 接口
+#### 选手 C++ 接口
 
 用于提供给选手进行 C++ 代码的编写。C++ 接口采用 C++17 标准，支持 Windows 和 Linux 平台。Windows 平台使用 MSBuild 进行构建，使用 v142（并兼容 v143） 平台工具集，编译工具为 MSVC；Linux 平台使用 CMake 进行构建，编译工具为 GCC。
 
-### 选手 Python 接口
+#### 选手 Python 接口
 
 用于提供给选手进行 Python 代码的编写。Python 接口使用 Python3。
 
