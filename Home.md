@@ -31,11 +31,11 @@ THUAI6 是一项多人实时在线竞技游戏。游戏在一定程度程度借�
 
 ## 游戏界面
 
-游戏界面由 Unity 写成。风格简洁而不失华美，简约又紧跟时代。下图为 THUAI5 游戏截图，THUAI6 游戏截图敬请期待：  
+游戏界面由 Unity 写成。风格简洁而不失华美，简约又紧跟时代：
 
 </br>
-<div align="center"><img src="https://github.com/eesast/THUAI6/blob/dev/resource/interface.jpg" width="30%" /></div>
-<div align="center">机算挑魁游戏截图</div>
+<div align="center"><img src="https://github.com/eesast/THUAI6/blob/dev/resource/interface.jpg" width="50%" /></div>
+<div align="center">毕业吧，少女</div>
 </br>
 
 ## 游戏设计
