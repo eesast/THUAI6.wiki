@@ -1,4 +1,4 @@
-![screenshot](https://raw.githubusercontent.com/eesast/THUAI5/dev/resource/main_interface.jpg)
+![screenshot](https://raw.githubusercontent.com/eesast/THUAI6/dev/resource/interface.jpg)
 
 THUAI6 - 清华大学第六届人工智能挑战赛  
 原电子系第二十四届队式程序设计大赛  
