@@ -26,7 +26,7 @@ THUAI6 is a multiplayer real-time online competitive game. The game borrows some
 
 The players are divided into two camps: students and troublemakers. The students need to play cooperatively in different "classrooms", study hard and earn high credits. The troublemaker camp needs to improve the AI of the troublemakers and find ways to interfere with their classmates and tempt them to indulge in fishing. During the learning process, students need to help other students in time to prevent them from being dropped from school. When the credits are high enough, students can come to the "school gate" before graduation. In addition, a variety of "campus weird talk treasure chest" can find good props, and even the key to the Sixth Church! Making full use of the props and playing to their strengths is also the secret to victory. Each game will be divided into two games, with both teams playing as students and troublemakers, and the team with the higher score in both games will win.
 
-The user interface is written in C++ or Python, using the C++17 standard for the C++ interface and Python3 for the Python interface, and supports both Windows and Linux platforms. Participants can write C++ code or Python code to control their character and play the game.
+The user interface is written in C++ or Python, using the C++17 standard for the C++ interface and Python 3.9 for the Python interface, and supports both Windows and Linux platforms. Participants can write C++ code or Python code to control their character and play the game.
 
 ## Game Interface
 
@@ -61,11 +61,11 @@ THUAI6 supports C++ and Python for writing player code, with plans to add more l
 
 #### Player C++ Interface
 
-The C++ interface is based on the C++17 standard and supports both Windows and Linux platforms; Windows platforms are built with MSBuild, using the v142 (and v143 compatible) platform toolset and compiled with MSVC; Linux platforms are built with CMake and compiled with GCC.
+The C++ interface is based on the C++17 standard and supports both Windows and Linux platforms; Windows platforms are built with MSBuild, using the v143 platform toolset and compiled with MSVC; Linux platforms are built with CMake and compiled with GCC.
 
 #### Player Python Interface
 
-The Python interface uses Python3.
+The Python interface uses Python 3.9.
 
 THUAI6 includes a Python interface for the first time, providing the basis for adding support for deep reinforcement learning in the future.
 
