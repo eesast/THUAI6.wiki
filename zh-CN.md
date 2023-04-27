@@ -1,4 +1,4 @@
-# THUAI6
+# THUAI6 Wiki
 
 ---
 
