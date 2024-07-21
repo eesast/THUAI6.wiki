@@ -4,7 +4,7 @@
 
 ## 概述
 
-THUAI6，即清华大学第六届人工智能挑战赛电子系赛道，为原清华大学电子系第 24 届队式程序设计大赛（teamstyle24）。THUAI6 是 [THUAI5](https://github.com/eesast/THUAI5/wiki) 的后继之作，在 THUAI5 的基础上重新制定了游戏规则，重新设计了游戏界面，进一步完善了游戏机制，优化了用户体验。
+THUAI6，即清华大学第六届人工智能挑战赛电子系赛道，为原清华大学电子系第 24 届队式程序设计大赛（teamstyle24），比赛名为“毕业吧，少女！”。THUAI6 是 [THUAI5](https://github.com/eesast/THUAI5/wiki) 的后继之作，在 THUAI5 的基础上重新制定了游戏规则，重新设计了游戏界面，进一步完善了游戏机制，优化了用户体验。
 
 THUAI6 比赛将于 2023 年 4 月 \~ 2023 年 5 月举行，敬请期待！
 
@@ -36,7 +36,7 @@ THUAI6 是一项多人实时在线竞技游戏。游戏在一定程度程度借�
 
 </br>
 <div align="center"><img src="https://raw.githubusercontent.com/eesast/THUAI6/dev/resource/interface.jpg" width="50%" /></div>
-<div align="center">毕业吧，少女</div>
+<div align="center">毕业吧，少女！</div>
 </br>
 
 ## 游戏设计
