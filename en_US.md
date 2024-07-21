@@ -2,7 +2,7 @@
 
 ## Overview
 
-THUAI6 is the successor of THUAI5, which redefined the game rules, redesigned the game interface, further improved the game mechanism, and optimized the user experience based on THUAI5. experience.
+THUAI6 is the successor of [THUAI5](https://github.com/eesast/THUAI5/wiki), called "Graduate, Girls!", which redefined the game rules, redesigned the game interface, further improved the game mechanism, and optimized the user experience based on THUAI5. experience.
 
 THUAI6 will be held in April 2023 ~ May 2023, so stay tuned!
 
@@ -34,7 +34,7 @@ The game interface is written in Unity. The style is simple but beautiful, minim
 
 </br>
 <div align="center"><img src="https://raw.githubusercontent.com/eesast/THUAI6/dev/resource/interface.jpg" width="50%" /></div>
-<div align="center">Graduate, Girl!</div>
+<div align="center">Graduate, Girls!</div>
 </br>
 
 ## Game Design
