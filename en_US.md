@@ -100,6 +100,6 @@ GitLink Mirror: [THUAI6: GitLink Mirror](https://www.gitlink.org.cn/EESAST/THUAI
 
 ## Development Team
 
-[The Electronic Engineering Department's Student Association of Science and Technology (EESAST) Software Center of Tsinghua University, aka the Electronic Engineering Deparment's Software Center (EESC) of Tsinghua University](https://eesast.com/home/divisions)
+[The Software Department of the **S**tudent **A**ssociation of **S**cience and **T**echnology of the **E**lectronic **E**ngineering Department (EESAST) of Tsinghua University, aka the **S**oftware **C**enter of the **E**lectronic **E**ngineering Deparment (EESC) of Tsinghua University](https://eesast.com/home/divisions)
 
 <img src="https://raw.githubusercontent.com/eesast/THUAI6/dev/resource/eesast_software_trans_enlarged.png" width="32" alt="EE Software Center">
